@@ -1,0 +1,65 @@
+body {
+  background-color: #1e1e1e;
+  color: #f5f5f5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #2c2c2c;
+}
+.navbar-brand, .nav-link {
+  color: #fff !important;
+}
+.nav-link:hover, .dropdown-item:hover {
+  color: #0d6efd !important;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(to right, #0f0f0f, #2c2c2c);
+  padding: 120px 0;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+/* Secciones como páginas */
+.page-section {
+  display: none;
+  min-height: 100vh;
+}
+.page-section.active {
+  display: block;
+  animation-duration: 0.8s;
+}
+
+/* Imágenes */
+.page-section img {
+  object-fit: cover;
+  height: 100%;
+  width: 100%;
+}
+
+/* Footer */
+footer {
+  background-color: #111;
+}
+.mendix-info-text {
+    /* Basic text color for visibility */
+    color: #A9A9A9; 
+    /* Adjust font size to be noticeable but not overwhelming */
+    font-size: 1.2em; 
+    /* Center the text */
+    text-align: center; 
+    /* Add vertical space above and below to fill the area */
+    margin-top: 40px; 
+    margin-bottom: 40px; 
+    /* Optional: Limit width so the text doesn't span the entire screen */
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    /* Optional: Change font weight */
+    font-weight: 300; 
+}
